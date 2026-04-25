@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<PackageId>industREAL.Utils.Joystick</PackageId>
+		<Version>0.0.8</Version>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<Authors>industREAL</Authors>
+		<Description>industREAL Windows/Linux supported joystick/keypad library</Description>
+		<IsPackable>true</IsPackable>
+		<PackProjectReferences>true</PackProjectReferences>
+
+	</PropertyGroup>
+
+	<!-- SharpDX only on Windows -->
+	<ItemGroup Condition="'$(IsWindows)' == 'true'">
+		<PackageReference Include="SharpDX"             Version="4.2.0" />
+		<PackageReference Include="SharpDX.DirectInput" Version="4.2.0" />
+	</ItemGroup>
+
+	<!-- Exclude Windows backend file when targeting Linux -->
+	<ItemGroup Condition="'$(IsWindows)' != 'true'">
+		<Compile Remove="JoystickBackendWindows.cs" />
+	</ItemGroup>
+</Project>

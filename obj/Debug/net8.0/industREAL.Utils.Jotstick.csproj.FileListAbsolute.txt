@@ -1,0 +1,11 @@
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\bin\Debug\net8.0\industREAL.Utils.Jotstick.deps.json
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\bin\Debug\net8.0\industREAL.Utils.Jotstick.dll
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\bin\Debug\net8.0\industREAL.Utils.Jotstick.pdb
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.AssemblyInfoInputs.cache
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.AssemblyInfo.cs
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.csproj.CoreCompileInputs.cache
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.dll
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\refint\industREAL.Utils.Jotstick.dll
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\industREAL.Utils.Jotstick.pdb
+D:\GitHub\industREAL.CAN.CanUtil\industREAL.Utils.Jotstick\obj\Debug\net8.0\ref\industREAL.Utils.Jotstick.dll
