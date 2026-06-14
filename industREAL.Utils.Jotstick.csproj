@@ -17,8 +17,8 @@
 		<Copyright>Copyright © 2026 industREAL.tech Ltd</Copyright>
 		<PackageLicenseExpression>LGPL-3.0-only</PackageLicenseExpression>
 		<RepositoryType>git</RepositoryType>
-		<RepositoryUrl>https://git.industreal.tech/industREAL.Utils/joystickreader</RepositoryUrl>
-		<PackageProjectUrl>https://git.industreal.tech/industREAL.Utils/joystickreader</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/industREAL-tech/utils-joystick</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/industREAL-tech/utils-joystick</PackageProjectUrl>
 		<PackageTags>industREAL;joystick;keypad;input;DirectInput</PackageTags>
 		<DebugType>embedded</DebugType>
 		<Deterministic>true</Deterministic>
